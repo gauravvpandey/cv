@@ -40,6 +40,11 @@ h1 strong{font-weight:600;}
 .btn-p:hover{background:#2e2d2b;transform:translateY(-1px);}
 .btn-o{background:transparent;color:var(--text);border:0.5px solid var(--border2);font-family:var(--sans);font-size:13px;font-weight:500;padding:10px 20px;border-radius:8px;cursor:pointer;transition:all var(--ease);}
 .btn-o:hover{background:var(--bg3);}
+.btn-dl{background:transparent;color:var(--accent);border:0.5px solid rgba(61,107,255,0.35);font-family:var(--sans);font-size:13px;font-weight:500;padding:10px 20px;border-radius:8px;cursor:pointer;transition:all var(--ease);display:inline-flex;align-items:center;gap:7px;text-decoration:none;}
+.btn-dl:hover{background:var(--accent-lt);border-color:rgba(61,107,255,0.5);}
+.btn-dl svg{flex-shrink:0;}
+.nav-dl{font-family:var(--sans);font-size:12px;font-weight:500;color:var(--accent);background:var(--accent-lt);border:0.5px solid rgba(61,107,255,0.25);padding:6px 14px;border-radius:7px;cursor:pointer;transition:all var(--ease);display:inline-flex;align-items:center;gap:6px;text-decoration:none;}
+.nav-dl:hover{background:#dde6ff;}
 .contact-row{display:flex;gap:18px;flex-wrap:wrap;}
 .cl{font-family:var(--mono);font-size:11px;color:var(--text2);text-decoration:none;display:flex;align-items:center;gap:5px;transition:color var(--ease);}
 .cl:hover{color:var(--text);}
@@ -288,6 +293,10 @@ html{scroll-behavior:smooth;}
     <a onclick="showPage('landing');setTimeout(()=>jump('experience'),50)">Experience</a>
     <a onclick="showPage('landing');setTimeout(()=>jump('tech'),50)">Technologies</a>
     <a onclick="showPage('landing');setTimeout(()=>jump('contact'),50)">Contact</a>
+    <a class="nav-dl" href="GauravPandeyCV.pdf" download="Gaurav_Pandey_Resume.pdf">
+      <svg width="13" height="13" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 1v8M4 6l3 3 3-3M2 11h10" stroke="#3d6bff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Resume
+    </a>
   </div>
 </nav>
 
@@ -305,6 +314,10 @@ html{scroll-behavior:smooth;}
       <div class="hero-btns">
         <button class="btn-p" onclick="jump('tech')">Explore Technologies</button>
         <button class="btn-o" onclick="jump('experience')">View Experience</button>
+        <a class="btn-dl" href="GauravPandeyCV.pdf" download="Gaurav_Pandey_Resume.pdf">
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 1v8M4 6l3 3 3-3M2 11h10" stroke="#3d6bff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Download Resume
+        </a>
       </div>
       <div class="contact-row" id="contact">
         <a class="cl" href="mailto:gauravv.pandeyy@gmail.com">✉ gauravv.pandeyy@gmail.com</a>
